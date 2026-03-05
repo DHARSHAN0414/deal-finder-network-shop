@@ -1,0 +1,7 @@
+{
+  "name": "Deal Finder Network Shop",
+  "description": "A modern e-commerce experience powered by AI to help you find the best deals and products.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
